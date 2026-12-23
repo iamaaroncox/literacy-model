@@ -1,0 +1,19 @@
+[project]
+name = "literacy-model"
+version = "0.1.0"
+description = "leisurely reading vs screen time ODE model"
+authors = [
+    {name = "Aaron Cox",email = "iamaaroncox@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.5.5,<3.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)",
+    "scipy (>=1.18.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
